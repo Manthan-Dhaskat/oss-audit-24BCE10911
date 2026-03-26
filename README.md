@@ -81,7 +81,7 @@ For this project, I have chosen **Python** as my open-source software. Python is
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/oss-audit-YOUR_ROLL_NUMBER.git
+git clone https://github.com/Manthan-Dhaskat/oss-audit-YOUR_ROLL_NUMBER.git
 cd oss-audit-YOUR_ROLL_NUMBER
 ```
 
@@ -100,31 +100,31 @@ chmod +x *.sh
 #### Run Script 1
 
 ```bash
-./script1_system_info.sh
+./script1.sh
 ```
 
 #### Run Script 2
 
 ```bash
-./script2_package_checker.sh
+./script2.sh
 ```
 
 #### Run Script 3
 
 ```bash
-./script3_disk_auditor.sh
+./script3.sh
 ```
 
 #### Run Script 4
 
 ```bash
-./script4_log_analyzer.sh /var/log/syslog error
+./script4.sh /var/log/syslog error
 ```
 
 #### Run Script 5
 
 ```bash
-./script5_manifest_generator.sh
+./script5.sh
 ```
 
 ---
